@@ -1,4 +1,9 @@
-# Multi-dimensional RRT Planner
+# Multi-dimensional RRT Planner #
+
+## Enhanced RMPD Research Adaption ##
+This project is adapted from the original produced by David Dorf, which
+can be found at https://github.com/david-dorf/multidim_rrt_planner/tree/main.
+Adaptions were made by Joshua Deckman for use with [code for his thesis](https://github.com/JD-C-hub/enhanced_rmpd_ros).
 
 ## Authors and Contributors
 Author: David Dorf
